@@ -264,13 +264,12 @@ DEPI_project/
 │   ├── streaming/              # Rolling buffer and dataset replay
 │   └── pipeline.py             # Runs the pipeline on all datasets
 │
-├── APP/                        # Streamlit application
+├── app/                        # Streamlit application
 │   ├── application.py          # Dashboard entry point
 │   ├── mailer.py               # Email alerts (Brevo / Gmail SMTP)
 │   ├── data_utils.py           # Dataset detection and preparation
 │   ├── results_loader.py       # Loads pipeline results and SOP documents
 │   ├── theme.py                # Styling and chart theme
-│   ├── faiss_retriever.py      # Optional semantic SOP search
 │   └── static/videos/          # Intro clips per dataset
 │
 ├── out/                        # Per-dataset outputs
