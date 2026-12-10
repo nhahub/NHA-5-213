@@ -1,0 +1,12 @@
+Sentinel Graduation Vision - Brevo setup
+
+1. Use your Brevo API key (not an MCP API key).
+2. Verify the sender in Brevo > Settings > Senders, domains, IPs.
+3. Create .streamlit/secrets.toml next to application_brevo.py:
+brevo_api_key = "YOUR_BREVO_API_KEY"
+brevo_sender_email = "YOUR_VERIFIED_SENDER_EMAIL"
+brevo_sender_name = "Sentinel Guardian"
+4. Do not upload secrets.toml to GitHub.
+5. Run: streamlit run application_brevo.py
+
+The existing landing-page Email field remains the recipient. The message contains the selected window diagnosis, anomaly score, estimated RUL and SOP steps. The Top 10 option also includes a critical-window summary. Brevo acceptance is not an Inbox guarantee.
