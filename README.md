@@ -70,11 +70,11 @@ Rather than being a single model or a single application, Sentinel is an integra
 
 Sentinel currently supports three industrial application domains. Each has an independent JSON configuration and a dedicated output directory.
 
-| Dataset | Application Domain | Configuration | Output Directory |
-|---|---|---|---|
-| Water Pump | Industrial water pump monitoring | `configs/pump.json` | `out/pump/` |
-| Hydroponic IoT | IoT sensor monitoring | `configs/iot.json` | `out/iot/` |
-| Metro | Metro equipment monitoring | `configs/metro.json` | `out/metro/` |
+| Dataset | Application Domain | Configuration | Output Directory | Source |
+|---|---|---|---|---|
+| Water Pump | Industrial water pump monitoring | `configs/pump.json` | `out/pump/` | [Kaggle – Pump Sensor Data](https://kaggle.com/datasets/nphantawee/pump-sensor-data) |
+| Hydroponic IoT | IoT sensor monitoring | `configs/iot.json` | `out/iot/` | [Kaggle – Hydroponics Datasets](https://www.kaggle.com/datasets/itsmonir31/hydroponics-datasets) |
+| Metro | Metro equipment monitoring | `configs/metro.json` | `out/metro/` | [Kaggle – MetroPT-3 Dataset](https://kaggle.com/datasets/joebeachcapital/metropt-3-dataset) |
 
 ### Why dataset-specific configurations matter
 
